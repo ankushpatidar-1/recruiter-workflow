@@ -25,6 +25,7 @@ recruiter-workflow/
       SOP.md
       FAQ.md
       jobs/cook-bengaluru.md
+      jobs/hr-executive-udupi.md
     _template/
       SOP.md
       FAQ.md
@@ -35,7 +36,7 @@ recruiter-workflow/
 
 The [Chaayos SOP](companies/chaayos/SOP.md) covers sourcing and communication. Follow-up is part of communication for now. The third SOP section is open for definition.
 
-The [Bengaluru Cook job](companies/chaayos/jobs/cook-bengaluru.md) is the only vacancy described so far. The Job Hai URL is incomplete and the Drive destination is missing. Mumbai has no specified role yet. A third city was mentioned but not named.
+Chaayos has two documented openings. The [Bengaluru Cook job](companies/chaayos/jobs/cook-bengaluru.md) needs a complete Job Hai link. The [HR Executive job](companies/chaayos/jobs/hr-executive-udupi.md) has Job Hai ID `8835321`. Udupi is the proposed spelling of the hiring city and needs verification. Mumbai has no specified role yet.
 
 ### Example review
 
@@ -52,7 +53,7 @@ The recruiter can revise the draft. A draft never counts as a sent message.
 | Location | Contents |
 | --- | --- |
 | Git | SOPs, stable job keys, FAQ wording, approved shareable facts and review dates. Review changes in a Git diff. |
-| Private recruiter settings or the current authorized session | Actual Job Hai and Drive links mapped to the source and destination keys in each job file. Keys are labels until the recruiter supplies the links. |
+| Private recruiter settings or the current authorized session | Map link keys from each job file to Job Hai and Drive URLs. Local mappings in `.private/links.json` stay on this computer and are excluded from Git. |
 | Private Google Drive folder | One Excel workbook per vacancy with a `Candidates` worksheet. Keep follow-up activity in that job's activity tab or the existing private application log. |
 | Recruiter's local WhatsApp | Original messages and visible delivery evidence. Keep chats, candidate details, credentials and session data out of Git. |
 

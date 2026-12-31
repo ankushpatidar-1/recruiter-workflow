@@ -1,6 +1,6 @@
 # Chaayos hiring SOP
 
-**Draft for recruiter review.** Company key `chaayos`. Treat “Chayyos” and “Chayyosy” as spelling variants in the brief. Verify the employer in Job Hai before importing.
+**Draft for recruiter review.** Company key `chaayos`. Treat “Chayyos”, “Chayyosy” and “Chaious” as spelling variants in the brief. Verify the employer in Job Hai before importing.
 
 ## 1. Sourcing strategy
 
@@ -8,8 +8,9 @@
 | --- | --- | --- | --- |
 | Bengaluru (Bangalore) | Cook | [Cook in Bengaluru](jobs/cook-bengaluru.md) | Full Job Hai link and private Drive destination needed. |
 | Mumbai | Unspecified | No vacancy supplied | Confirm the role and source before opening a search. |
+| Udupi (entered as “upupi”) | HR Executive | [Job Hai 8835321](jobs/hr-executive-udupi.md) | Link supplied. Verify the hiring city and listing, then resolve the Drive destination before import. |
 
-The brief mentions three locations. Confirm the third city before adding it. No roles were provided for the other numbered openings.
+Use the HR Executive vacancy only for Job Hai ID `8835321`. Confirm the city against the listing or with the recruiter before sharing it with candidates. If the listing shows a different city, pause and reconcile the vacancy.
 
 For each vacancy, resolve the private links listed in its job file. Use [Job Hai sourcing](../../.agents/skills/job-hai-get-candidates/SKILL.md) to append new applications to that vacancy's own Excel workbook in Drive only when an import was requested. Reuse the file on later runs. A candidate may apply once per vacancy. Preserve the supplied filters. No additional screening criteria have been provided.
 
