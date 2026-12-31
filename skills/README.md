@@ -1,0 +1,70 @@
+# Recruiting agent | SOP design for review
+
+Start with the company and vacancy. The same three skills serve every company. Each company owns its hiring rules, job facts and approved answers.
+
+| Recruiter request | What the agent does | Result |
+| --- | --- | --- |
+| “Find new Chaayos cooks in Bangalore.” | [Recruiting agent](recruiting-agent/SKILL.md) finds the Bengaluru vacancy and hands its source and destination to [Job Hai](job-hai-get-candidates/SKILL.md). | A preview or verified new leads, with duplicates and exceptions counted separately. |
+| “Have we spoken to this candidate? What next?” | [Candidate engagement](candidate-engagement/SKILL.md) checks the matched WhatsApp conversation and the private recruiting record. | Last exchange, outstanding question, next action, owner and any agreed deadline. |
+| “They asked about salary and the interview location. Draft a reply.” | Match each question to the company's FAQ and check the exact vacancy. | One draft plus a private list of facts the recruiter still needs to confirm. |
+| “Send the draft I approved.” | Recheck the recipient, latest message, approval and vacancy facts. | One verified outcome or an explicit reason the message was not sent. |
+
+## Folder structure
+
+```text
+skills/
+  README.md
+  recruiting-agent/
+    SKILL.md
+    companies/
+      chaayos/
+        SOP.md
+        FAQ.md
+        jobs/
+          cook-bengaluru.md
+      _template/
+        SOP.md
+        FAQ.md
+        jobs/
+          role-city.md
+  job-hai-get-candidates/
+    SKILL.md
+  candidate-engagement/
+    SKILL.md
+```
+
+## First company to review
+
+The [Chaayos SOP](recruiting-agent/companies/chaayos/SOP.md) covers sourcing and communication. Follow-up is part of communication for now. The third SOP section is open for definition.
+
+The [Bengaluru Cook job](recruiting-agent/companies/chaayos/jobs/cook-bengaluru.md) is the only vacancy described so far. The Job Hai URL is incomplete and the Drive destination is missing. Mumbai has no specified role yet. A third city was mentioned but not named.
+
+### Example review
+
+Suppose the last message about the Bengaluru Cook role reads “Night shift hai? Interview kahan hoga?” and there is no later reply. The [Chaayos FAQ](recruiting-agent/companies/chaayos/FAQ.md) matches both questions. The job record has neither fact confirmed.
+
+**Recruiter summary** — The candidate is waiting for shift and venue details. The recruiter needs to confirm both for this vacancy. No deadline was agreed.
+
+**WhatsApp draft** — “Namaste! Bengaluru Cook role ki shift timing aur interview ka exact address abhi confirm hona baaki hai. Details confirm hote hi hum aapko yahin batayenge.”
+
+The recruiter can revise the draft. A draft never counts as a sent message.
+
+## Where information belongs
+
+| Location | Contents |
+| --- | --- |
+| Git | SOPs, stable job keys, FAQ wording, approved shareable facts and review dates. Review changes in a Git diff. |
+| Private recruiter settings or the current authorized session | Actual Job Hai and Drive links mapped to the source and destination keys in each job file. Keys are labels until the recruiter supplies the links. |
+| Private Google Sheet | Central leads. For follow-up, use a separate activity tab or the existing application log keyed by candidate reference, company and job key. |
+| Recruiter's local WhatsApp | Original messages and visible delivery evidence. Keep chats, candidate details, credentials and session data out of Git. |
+
+Job Hai deduplicates people across the central lead list. A person can discuss several vacancies. Keep the conversation and next step separate for each vacancy without duplicating the lead.
+
+## Add a company
+
+1. Copy the entire [company template](recruiting-agent/companies/_template/) to a unique company folder under `recruiting-agent/companies/`. Use the folder name as the company key.
+2. Fill in the SOP and FAQ. Copy the job template once per vacancy, rename the files and link each from the SOP. Give repeat openings distinct job keys.
+3. Map private links, verify the vacancy and review each answer. Use the live job record for changing facts such as pay and venue.
+4. Test a sourcing preview, a known duplicate, a missing answer and an ambiguous recipient before using live actions. No shared skill edits are needed for another company using the same channels.
+
+This is a design and instruction package. It does not install skills, connect accounts, provision sheets or run scheduled work.
