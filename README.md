@@ -2,8 +2,16 @@
 
 This package provides a reusable local workbook toolkit plus the first company module, Chaayos. It was designed to sit next to Ankush's private Excel recruitment workbench and give Anu a simple repeatable workflow. It does not install a personal skill, change a Dot's settings or deploy an app.
 
+## Skills in this package
+
+| Skill | When to use it |
+| --- | --- |
+| [Recruiter workflow](SKILL.md) | Track applications by company and job, manage tasks and log recruiting activity in the workbook. |
+| [Get new candidates from Job Hai](skills/job-hai-get-candidates/SKILL.md) | Preview or import new people from a Job Hai link into the central lead sheet. Check for duplicates across jobs and companies. |
+
+The Job Hai skill is a draft. Live imports require an authorized browser session and access to the linked Google Drive destination. Start with a preview to check the matches without writing rows.
+
 **Included**
-- recruiter-workflow/SKILL.md: compact reusable instructions for authorized agents.
 - scripts/recruiter.py: working command-line workbook tools for local Excel copies.
 - businesses/chaayos/business.json + context.md: exact supplied interview addresses, verification flags and configurable templates.
 - references/workbook-tools.md: matching worksheet headers, operation and CLI guide.
