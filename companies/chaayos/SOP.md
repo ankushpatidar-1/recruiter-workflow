@@ -11,13 +11,13 @@
 
 The brief mentions three locations. Confirm the third city before adding it. No roles were provided for the other numbered openings.
 
-For each vacancy, resolve the private links listed in its job file. Use [Job Hai sourcing](../../../job-hai-get-candidates/SKILL.md) to append new applications to that vacancy's own Excel workbook in Drive only when an import was requested. Reuse the file on later runs. A candidate may apply once per vacancy. Preserve the supplied filters. No additional screening criteria have been provided.
+For each vacancy, resolve the private links listed in its job file. Use [Job Hai sourcing](../../.agents/skills/job-hai-get-candidates/SKILL.md) to append new applications to that vacancy's own Excel workbook in Drive only when an import was requested. Reuse the file on later runs. A candidate may apply once per vacancy. Preserve the supplied filters. No additional screening criteria have been provided.
 
 Return each job's workbook link, coverage, verified additions, existing matches, repeats and unresolved identities. Share totals and private references, keeping candidate data out of Git.
 
 ## 2. Communication and engagement
 
-Use [candidate engagement](../../../candidate-engagement/SKILL.md) with the matched vacancy and [Chaayos FAQ](FAQ.md). The channel is the recruiter's local WhatsApp. No recurring reminders or automatic sends are configured.
+Use [candidate engagement](../../.agents/skills/candidate-engagement/SKILL.md) with the matched vacancy and [Chaayos FAQ](FAQ.md). The channel is the recruiter's local WhatsApp. No recurring reminders or automatic sends are configured.
 
 | Latest verified state | Proposed next action | Owner |
 | --- | --- | --- |

@@ -12,7 +12,7 @@ Describe the authorized source, search filters and Drive folder. Assign each vac
 
 ## 2. Communication and engagement
 
-Link the [company FAQ](FAQ.md). Define the channel, tone, escalation owner and follow-up rules. For each stage, record the trigger, next action, owner, timing and stop condition. Use the shared [engagement skill](../../../candidate-engagement/SKILL.md) for conversation review and approved sends.
+Link the [company FAQ](FAQ.md). Define the channel, tone, escalation owner and follow-up rules. For each stage, record the trigger, next action, owner, timing and stop condition. Use the shared [engagement skill](../../.agents/skills/candidate-engagement/SKILL.md) for conversation review and approved sends.
 
 ## 3. Additional company process
 

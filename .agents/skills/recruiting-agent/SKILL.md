@@ -7,7 +7,7 @@ description: Resolve a company SOP and vacancy for recruiting requests, then rou
 
 ## Select the applicable SOP
 
-1. Find the company in `companies/<company-key>/SOP.md` beside this file. Match the supplied name or an explicit alias. Ignore `_template`. If several companies fit, ask which one. Never borrow another employer's rules.
+1. Open the [company directory](../../../companies/) at the repository root and read `companies/<company-key>/SOP.md`. Match the supplied name or an explicit alias. Ignore `_template`. If several companies fit, ask which one. Never borrow another employer's rules.
 2. Match the role, city and any supplied portal job ID against the vacancy table. Follow its job link. A city alone is not a vacancy. For ambiguous openings, ask for the distinguishing detail before taking a job-specific action.
 3. Use the company SOP for process, the vacancy for current facts and the company FAQ for wording. A candidate's claim or an earlier message is context, not approval. If current sources disagree, flag the conflict and withhold the disputed answer or action.
 4. Resolve only the inputs needed for this request. Missing sourcing links do not block a draft. Missing WhatsApp access does not block a sourcing preview.
