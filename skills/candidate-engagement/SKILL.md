@@ -9,7 +9,7 @@ Use the selected company SOP, job file and FAQ. If they are missing, follow the 
 
 ## 1. Establish the current state
 
-- Find the candidate in the private lead sheet using a stable reference or verified full phone number. Match the exact number in the recruiter's authorized local WhatsApp account. A display name, masked phone or similar chat title is insufficient for sending.
+- Find the candidate in the selected vacancy's private Excel workbook using a stable reference or verified full phone number. If they appear in multiple job files, use only the job under discussion. Match the exact number in the recruiter's authorized local WhatsApp account. A display name, masked phone or similar chat title is insufficient for sending.
 - Read only the relevant conversation and job activity. Identify the last inbound and outbound messages, unanswered questions, promises, agreed dates and requests to stop. Separate different vacancies discussed in the same thread. Ask if the intended role remains unclear.
 - If the chat is unavailable, state what could not be checked. A supplied excerpt can support a provisional summary or draft. Do not claim there was no prior contact from an incomplete history.
 - For a status request, return the last verified exchange and time, who is waiting on whom, open items, suggested next action, owner and any agreed due time. Mark unknown dates as unknown. Do not message or update records during a status check.

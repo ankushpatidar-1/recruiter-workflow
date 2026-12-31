@@ -1,17 +1,18 @@
 ---
 name: job-hai-get-candidates
-description: Open a recruiter-provided Job Hai link in the browser, check candidates against a central lead database, and preview or save only new people to a Google Sheet in Drive. Use for Job Hai lead imports and repeat checks.
+description: Preview or import Job Hai candidates from a recruiter-provided browser link into a separate Excel workbook for each vacancy in Google Drive. Reuse the job's workbook and skip duplicate applications on repeat runs.
 ---
 
 # Get new candidates from Job Hai
 
-Use the recruiter's **Job Hai link** and **Google Drive link**. By default, the Google Sheet in Drive is both the database and the destination. If the recruiter identifies a separate database, check both it and the destination before adding anyone. Ask only for missing links or unresolved choices.
+Use one **Excel file (.xlsx) per vacancy** in Google Drive. Different jobs may share a Drive folder. Never combine jobs into one file, even on separate tabs. Run the steps independently for each requested job.
 
-## Locate the lead database
+## Resolve the job and workbook
 
-1. Open the linked sheet through the authorized Google Drive or Sheets connection. For a folder link, find the existing central lead sheet. If several files could be the database, ask which one to use. If the folder has no lead database and is intended for first-time setup, create one Google Sheet named `Recruitment Leads` with a `Candidates` tab on the first authorized import. Reuse it on later runs.
-2. Identify the lead columns and read the identity fields across all relevant candidate tabs, including filtered rows and previous jobs. Include every source when checking phones. If a required database cannot be read completely, stop before importing. Never interpret missing access as an empty database.
-3. For an existing Recruitment Workbench, match the company and portal job ID to an actual open vacancy in `Jobs`. Use its local Job ID and company candidate sheet. Exclude location references. Preserve the workbook's application IDs, formulas, validation and history. Use its existing ID generation and logging rules for new rows. If the linked file is Excel, use a version-checked workbook update or report the missing capability. Do not silently convert it or create a second database.
+1. Verify the employer, role, city and vacancy against the Job Hai link. Use the permanent internal job key from the SOP or, if absent, the employer and stable portal job ID. A reopened position with a new vacancy ID needs a distinct key. Ask for a missing identifier if the opening cannot be distinguished. Separate mixed search results by verified job before writing.
+2. Resolve the job's private Drive file link first. Otherwise search the specified folder for a workbook with the exact job key, including renamed files where identifiable. Verify the file's job key and portal job ID where available. For an empty file, require an explicit mapping to this job. Before any writes, compare the resolved Drive file IDs across jobs. Block all affected jobs if they share a file ID, multiple files match one vacancy, a required link is inaccessible or a workbook contains another vacancy. Never infer a match from the title or city alone.
+3. If the folder has been fully checked and no matching workbook exists, plan `{Company} - {Role} - {City} - {Job key}.xlsx` with one `Candidates` worksheet. For example, `Chaayos - Cook - Bengaluru - chaayos-cook-bengaluru-01.xlsx`. Create it only on an authorized import with rows to save. Recheck for an existing file just before creation. Return the Drive file link for reuse under this job key. Never add a date suffix for repeat runs.
+4. For an existing workbook, read all identities, including filtered rows. If the recruiter provides a central database, check it read-only for this job's prior applications and cross-job matches. Never overwrite, convert or split a legacy database. Stop if a required source cannot be read completely. Missing access is not an empty result.
 
 ## Scan the linked results
 
@@ -21,7 +22,7 @@ Use the recruiter's **Job Hai link** and **Google Drive link**. By default, the 
 
 ## Decide who is new
 
-Apply the same comparison to stored rows and this run's results. Check across jobs and companies because this import counts **people**. Keep the workbook's separate job-level application rules intact.
+Deduplicate **within the selected job** across existing rows and this run. Count a known person applying to another job as a new application for the selected job, not as a new person. A match from another job alone must not suppress this application. If an existing application's job is unclear, hold it for review. Keep each job's pending identities separate.
 
 1. Normalize complete phones for matching. Remove spaces, parentheses, dots and hyphens. For Indian mobiles, treat the 10 digits starting with 6–9 and the same number prefixed by `0`, `91` or `+91` as one `+91` number. Keep other valid international numbers with their country code. Ignore masked, partial or ambiguous numbers.
 2. Compare full phones and stable Job Hai **candidate** IDs. Compare IDs only within the same portal and identity scope. A job ID, application ID, name or phone suffix cannot identify a person on its own.
@@ -30,17 +31,19 @@ Apply the same comparison to stored rows and this run's results. Check across jo
 
 ## Save and verify
 
-For a preview or dry run, report proposed additions without creating files or writing rows. For an import, use the requested destination and its existing headers. For a new sheet, require a candidate name and at least one usable identifier. Use these columns in order.
+For a preview, report the existing or planned workbook and proposed additions without creating files or writing rows. For an import, use authorized Excel-compatible tools that can save and verify a real `.xlsx` in Drive. Update the same Drive file ID with a version check. Preserve existing headers, formulas, formatting, filters and permissions. If the tool only supports native Google Sheets or cannot safely update Excel, report the blocker without converting the file or uploading a duplicate.
+
+For a new or explicitly mapped blank workbook, initialize the `Candidates` worksheet on the first authorized write. Require a candidate name and at least one usable identifier. Use these columns in order.
 
 | Columns | What to record |
 | --- | --- |
 | Candidate name, Phone, Portal candidate ID | Observed name, normalized full phone and stable ID. Store phones and IDs as text. |
 | Location, Experience, Salary as provided | Only the details shown by Job Hai. |
-| Company, Portal job ID, Source | Verified vacancy details when available and `Job Hai` as the source. |
+| Company, Job key, Job title, Job city, Portal job ID, Source | Verified vacancy details, the stable job key and `Job Hai` as the source. Keep these separate from the candidate's location. |
 | Application Received At (IST), Imported At (IST), Stage | Preserve the source date or timestamp at its original precision. Record the actual import time separately and set new rows to `New`. |
 
 Leave unknown details blank. Write external text as literal values so it cannot run as a formula. Keep existing sharing permissions unchanged.
 
-Immediately before appending, recheck the destination and database for new matches. Append only unmatched rows. Read back the saved identifiers and verify each addition appears once in the intended tab. If a write times out, reconcile against the sheet before retrying only confirmed missing rows. Stop if the result remains uncertain.
+Immediately before appending, recheck the file version and job-specific matches. If the version changed, reload and compare again. Append only unmatched rows. Reopen the saved file from Drive and verify each addition appears once under the correct job. After a timeout, locate the file and reconcile saved rows before retrying only confirmed missing rows. Stop if the result remains uncertain.
 
-Return the sheet link, tab, scan coverage, number checked, verified additions (or proposed additions for a preview), existing matches, repeats within the run, and records needing review. Identify incomplete writes and blockers separately. Use page positions or row references for review and keep personal details out of the summary.
+Report separately for each job key. Include the workbook link or planned filename, worksheet, scan coverage, number checked, verified or proposed additions, same-job duplicates, repeats within the run and records needing review. Note known cross-job matches separately when observable. Identify incomplete writes and blockers. Use page positions or row references for review and keep personal details out of the summary.

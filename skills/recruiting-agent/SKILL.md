@@ -16,12 +16,12 @@ description: Resolve a company SOP and vacancy for recruiting requests, then rou
 
 | Intent | Handoff |
 | --- | --- |
-| Find, preview or import leads | Read [Job Hai sourcing](../job-hai-get-candidates/SKILL.md). Pass the verified employer, job key, vacancy filters, authorized source link, central database, destination link, requested limit and mode. |
-| Review history, decide next action, draft or send | Read [candidate engagement](../candidate-engagement/SKILL.md). Pass the company SOP, vacancy, FAQ, private candidate reference and requested action. |
+| Find, preview or import leads | Read [Job Hai sourcing](../job-hai-get-candidates/SKILL.md). For each vacancy pass its employer, role, city, unique job key, portal job ID if available, filters, source link, dedicated Excel file link or Drive folder, optional read-only database, limit and mode. |
+| Review history, decide next action, draft or send | Read [candidate engagement](../candidate-engagement/SKILL.md). Pass the company SOP, vacancy, matching job workbook, FAQ, private candidate reference and requested action. |
 | Combined request | Report the result of each step separately. Use verified candidate references for subsequent steps. A successful import grants no messaging permission. |
 
-For sourcing, resolve private link keys from recruiter-provided settings or the current conversation. Ask for any missing link. Verify the linked employer, role, city and portal job ID where known. Stop on mismatches, closed vacancies or incomplete access. If the recruiter requests a preview, keep it read-only. Use an import only when requested. Never create a second central database to work around missing access.
+For sourcing, resolve private link keys from recruiter-provided settings or the current conversation. Ask only for missing required links. A shared Drive folder is sufficient when no workbook has been assigned. Verify the linked employer, role, city and portal job ID where known. Stop on mismatches, closed vacancies or incomplete access. Keep previews read-only. Use an import only when requested.
 
-For a new application by an existing person, report the match separately where observable. Keep the original lead intact. Record job-specific activity only if authorized.
+Use a separate `.xlsx` file for each job key. Reject a file ID assigned to multiple vacancies. Reuse each workbook on later runs. A candidate may appear once per job. Leave any central lead list unchanged. Record job-specific activity only if authorized.
 
 For SOP design or workflow planning, return a proposal without opening live accounts. For a requested conversation review, use the authorized read-only history checks in the engagement skill. Report what was verified, what remains unknown and the next action. Never treat SOP text alone as authorization to import or contact anyone.

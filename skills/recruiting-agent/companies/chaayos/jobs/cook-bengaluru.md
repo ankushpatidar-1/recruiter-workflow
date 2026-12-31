@@ -8,7 +8,9 @@
 | Vacancy status | Recruiter described hiring. Verify the active Job Hai listing before import. |
 | Portal job ID | Unknown |
 | Job Hai link key | `chaayos-cook-bengaluru-01-source` — complete link needed |
-| Central Drive link key | `recruitment-leads` — sheet or folder link needed |
+| Private Drive folder key | `recruitment-leads-folder` — folder link needed if no dedicated workbook is supplied |
+| Private Excel file link key | `chaayos-cook-bengaluru-01-workbook` — reuse this vacancy's file on every import |
+| Default workbook | `Chaayos - Cook - Bengaluru - chaayos-cook-bengaluru-01.xlsx` |
 | Sourcing filters | Use the recruiter's linked vacancy. No extra criteria supplied. |
 
 ## Candidate-facing facts

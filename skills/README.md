@@ -55,10 +55,14 @@ The recruiter can revise the draft. A draft never counts as a sent message.
 | --- | --- |
 | Git | SOPs, stable job keys, FAQ wording, approved shareable facts and review dates. Review changes in a Git diff. |
 | Private recruiter settings or the current authorized session | Actual Job Hai and Drive links mapped to the source and destination keys in each job file. Keys are labels until the recruiter supplies the links. |
-| Private Google Sheet | Central leads. For follow-up, use a separate activity tab or the existing application log keyed by candidate reference, company and job key. |
+| Private Google Drive folder | One Excel workbook per vacancy with a `Candidates` worksheet. Keep follow-up activity in that job's activity tab or the existing private application log. |
 | Recruiter's local WhatsApp | Original messages and visible delivery evidence. Keep chats, candidate details, credentials and session data out of Git. |
 
-Job Hai deduplicates people across the central lead list. A person can discuss several vacancies. Keep the conversation and next step separate for each vacancy without duplicating the lead.
+## One Excel workbook per job
+
+Provide a Drive folder or a dedicated workbook link for each vacancy. A shared folder can contain many jobs. The first import with new rows creates a missing workbook such as `Chaayos - Cook - Bengaluru - chaayos-cook-bengaluru-01.xlsx`. Keep the returned file link in private settings under the job's workbook key. Repeat imports append to that file.
+
+The same person can appear once in each job they apply for. For example, if a Bengaluru Cook applicant later applies for a Mumbai vacancy, add that application to the Mumbai workbook only. Repeating either import adds no duplicate. An existing central list can be checked read-only.
 
 ## Add a company
 

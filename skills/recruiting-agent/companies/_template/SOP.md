@@ -8,7 +8,7 @@ Copy this directory before use. Replace the heading with the employer's name. Re
 | --- | --- | --- | --- | --- |
 | City | Role | [Job template](jobs/role-city.md) | Channel | Draft |
 
-Describe the authorized source, search filters, central database, destination and any company-specific exceptions. Record actual links in private settings. Specify whether the employer uses the shared lead database or an isolated one.
+Describe the authorized source, search filters and Drive folder. Assign each vacancy its own job key and Excel workbook. Jobs can share a folder. Keep actual links private and reuse the same file ID for every import of that vacancy.
 
 ## 2. Communication and engagement
 
